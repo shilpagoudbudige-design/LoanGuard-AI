@@ -1,0 +1,332 @@
+{
+  "project": "LoanGuard AI",
+  "trained_at": "2026-12-01T09:53:37+00:00",
+  "best_model": "Logistic Regression",
+  "calibration_method": "sigmoid",
+  "calibration_brier_oof": {
+    "none": 0.1709463919060937,
+    "sigmoid": 0.10974089214314248,
+    "isotonic": 0.11031078907395213
+  },
+  "n_train": 4800,
+  "n_test": 1200,
+  "default_rate": 0.17366666666666666,
+  "thresholds": {
+    "low_risk_max": 0.2,
+    "high_risk_min": 0.5
+  },
+  "operating_threshold": 0.2729745092912546,
+  "comparison": {
+    "Logistic Regression": {
+      "best_params": {
+        "C": 0.1
+      },
+      "cv": {
+        "roc_auc": 0.8202463747610081,
+        "pr_auc": 0.5347745607584179,
+        "f1": 0.4952324937342579
+      },
+      "selection_score": 0.677510467759713,
+      "test_at_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.7791666666666667,
+        "precision": 0.4267352185089974,
+        "recall": 0.7980769230769231,
+        "f1": 0.5561139028475712,
+        "roc_auc": 0.8472539934863523,
+        "pr_auc": 0.5758466370830445,
+        "brier": 0.16197725886084915,
+        "confusion_matrix": [
+          [
+            769,
+            223
+          ],
+          [
+            42,
+            166
+          ]
+        ]
+      }
+    },
+    "Random Forest": {
+      "best_params": {
+        "n_estimators": 300,
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "max_depth": null
+      },
+      "cv": {
+        "roc_auc": 0.8065970823945987,
+        "pr_auc": 0.508458537052274,
+        "f1": 0.5067098944440176
+      },
+      "selection_score": 0.6575278097234363,
+      "test_at_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.8283333333333334,
+        "precision": 0.5040322580645161,
+        "recall": 0.6009615384615384,
+        "f1": 0.5482456140350878,
+        "roc_auc": 0.8306790865384616,
+        "pr_auc": 0.5421663769212368,
+        "brier": 0.13116219422437916,
+        "confusion_matrix": [
+          [
+            869,
+            123
+          ],
+          [
+            83,
+            125
+          ]
+        ]
+      }
+    },
+    "XGBoost": {
+      "best_params": {
+        "subsample": 1.0,
+        "n_estimators": 100,
+        "min_child_weight": 3,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "colsample_bytree": 1.0
+      },
+      "cv": {
+        "roc_auc": 0.8113751056643338,
+        "pr_auc": 0.5170236317264321,
+        "f1": 0.49206096714515724
+      },
+      "selection_score": 0.6641993686953829,
+      "test_at_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.7733333333333333,
+        "precision": 0.4148936170212766,
+        "recall": 0.75,
+        "f1": 0.5342465753424658,
+        "roc_auc": 0.8353995424937966,
+        "pr_auc": 0.5466344324700975,
+        "brier": 0.1626119508724954,
+        "confusion_matrix": [
+          [
+            772,
+            220
+          ],
+          [
+            52,
+            156
+          ]
+        ]
+      }
+    }
+  },
+  "final_metrics_test": {
+    "threshold": 0.273,
+    "accuracy": 0.8341666666666666,
+    "precision": 0.5169811320754717,
+    "recall": 0.6586538461538461,
+    "f1": 0.5792811839323467,
+    "roc_auc": 0.8476126318238213,
+    "pr_auc": 0.5778732430531416,
+    "brier": 0.10291766227980866,
+    "confusion_matrix": [
+      [
+        864,
+        128
+      ],
+      [
+        71,
+        137
+      ]
+    ]
+  },
+  "permutation_importance": [
+    {
+      "feature": "credit_score",
+      "importance": 0.1383772099875931,
+      "std": 0.008166572532103457
+    },
+    {
+      "feature": "debt_to_income",
+      "importance": 0.05068141284119101,
+      "std": 0.0033736898499480117
+    },
+    {
+      "feature": "loan_amount",
+      "importance": 0.021298270781637707,
+      "std": 0.005999941717128837
+    },
+    {
+      "feature": "previous_delinquencies",
+      "importance": 0.017753566997518577,
+      "std": 0.005347153983370727
+    },
+    {
+      "feature": "interest_rate",
+      "importance": 0.00784351736972697,
+      "std": 0.0014645966156090734
+    },
+    {
+      "feature": "revolving_utilization",
+      "importance": 0.007628334367245615,
+      "std": 0.00212826109215225
+    },
+    {
+      "feature": "loan_term",
+      "importance": 0.005411561724565717,
+      "std": 0.0008915839523843872
+    },
+    {
+      "feature": "loan_purpose",
+      "importance": 0.004067152605459002,
+      "std": 0.0012012991281486357
+    },
+    {
+      "feature": "employment_length",
+      "importance": 0.0032354993796525735,
+      "std": 0.001586968260518757
+    },
+    {
+      "feature": "annual_income",
+      "importance": 0.003056180210918069,
+      "std": 0.0017207707485747627
+    },
+    {
+      "feature": "num_credit_inquiries",
+      "importance": 0.0016642757444168543,
+      "std": 0.001655354039259638
+    },
+    {
+      "feature": "monthly_debt_payments",
+      "importance": 0.0011263182382133196,
+      "std": 0.001006929618301348
+    },
+    {
+      "feature": "age",
+      "importance": 0.0003092044044664677,
+      "std": 9.948363502880898e-05
+    },
+    {
+      "feature": "num_existing_loans",
+      "importance": 6.494261786595956e-05,
+      "std": 5.900756535058849e-05
+    },
+    {
+      "feature": "home_ownership",
+      "importance": -0.00023650744416880976,
+      "std": 0.003060969891900648
+    }
+  ],
+  "xgboost_importance": [
+    {
+      "feature": "credit_score",
+      "importance": 0.23668499290943146
+    },
+    {
+      "feature": "debt_to_income",
+      "importance": 0.07046198844909668
+    },
+    {
+      "feature": "interest_rate",
+      "importance": 0.06894239038228989
+    },
+    {
+      "feature": "previous_delinquencies",
+      "importance": 0.06019594520330429
+    },
+    {
+      "feature": "loan_purpose_small_business",
+      "importance": 0.05509485676884651
+    },
+    {
+      "feature": "loan_to_income",
+      "importance": 0.04468842223286629
+    },
+    {
+      "feature": "revolving_utilization",
+      "importance": 0.03902258351445198
+    },
+    {
+      "feature": "home_ownership_OWN",
+      "importance": 0.03863850608468056
+    },
+    {
+      "feature": "payment_to_income",
+      "importance": 0.03849532827734947
+    },
+    {
+      "feature": "home_ownership_OTHER",
+      "importance": 0.03599642589688301
+    },
+    {
+      "feature": "home_ownership_MORTGAGE",
+      "importance": 0.03056388907134533
+    },
+    {
+      "feature": "home_ownership_RENT",
+      "importance": 0.02952892705798149
+    },
+    {
+      "feature": "loan_purpose_car",
+      "importance": 0.027419889345765114
+    },
+    {
+      "feature": "employment_length",
+      "importance": 0.025433961302042007
+    },
+    {
+      "feature": "num_existing_loans",
+      "importance": 0.02487650141119957
+    }
+  ],
+  "reference_values": {
+    "age": 40.0,
+    "annual_income": 59000.0,
+    "employment_length": 5.3,
+    "loan_amount": 19800.0,
+    "loan_term": 36.0,
+    "interest_rate": 9.99,
+    "debt_to_income": 25.4,
+    "credit_score": 672.0,
+    "num_existing_loans": 2.0,
+    "num_credit_inquiries": 1.0,
+    "previous_delinquencies": 0.0,
+    "revolving_utilization": 41.5,
+    "monthly_debt_payments": 976.0,
+    "loan_purpose": "debt_consolidation",
+    "home_ownership": "RENT"
+  },
+  "data_cleaning": {
+    "rows_raw": 6025,
+    "duplicates_removed": 25,
+    "rows_clean": 6000,
+    "missing_values": {
+      "employment_length": 179,
+      "credit_score": 117,
+      "revolving_utilization": 58
+    },
+    "outliers_iqr_detected": {
+      "age": 27,
+      "annual_income": 247,
+      "employment_length": 161,
+      "loan_amount": 236,
+      "loan_term": 460,
+      "interest_rate": 27,
+      "debt_to_income": 47,
+      "credit_score": 20,
+      "num_existing_loans": 24,
+      "num_credit_inquiries": 384,
+      "previous_delinquencies": 53,
+      "revolving_utilization": 1,
+      "monthly_debt_payments": 291
+    }
+  },
+  "class_imbalance_handling": "class weights (balanced / scale_pos_weight)",
+  "score_explanation": "Credit Risk Score = round(1000 x (1 - default probability)). A 5% default probability gives 950; a 60% default probability gives 400. Higher score = lower risk. The default probability comes from a calibrated machine-learning model trained on a synthetic dataset. This is NOT a bank credit bureau score such as CIBIL or FICO.",
+  "disclaimer": "LoanGuard AI is an educational decision-support tool trained on a synthetic dataset. It is not a bank credit bureau score (such as CIBIL or FICO) and must not be used to approve or reject real loan applications.",
+  "versions": {
+    "python": "3.10.0",
+    "scikit-learn": "1.5.2",
+    "pandas": "2.2.3",
+    "numpy": "1.26.4"
+  }
+}

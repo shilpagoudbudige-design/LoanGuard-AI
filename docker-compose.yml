@@ -1,0 +1,14 @@
+services:
+  loanguard:
+    build: .
+    container_name: loanguard-ai
+    ports:
+      - "8000:8000"
+    environment:
+      - LOW_RISK_MAX=0.20
+      - HIGH_RISK_MIN=0.50
+    volumes:
+      - loanguard_db:/app/storage
+    restart: unless-stopped
+volumes:
+  loanguard_db:

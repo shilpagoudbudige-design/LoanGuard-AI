@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest==8.3.4
+httpx==0.28.1
+# Optional: global SHAP plot after training (needs a C++ capable wheel; skip if install fails)
+# shap==0.46.0

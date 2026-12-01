@@ -1,0 +1,15 @@
+body { background:#f3f5f9; font-family: "Segoe UI", system-ui, sans-serif; }
+.lg-nav { background: linear-gradient(90deg,#0b2545,#13315c); }
+.lg-disclaimer { background:#fff8e1; border-bottom:1px solid #f1e0a0; color:#6b5600; font-size:.82rem; padding:.4rem 1rem; text-align:center; }
+.lg-card { border:0; border-radius:12px; box-shadow:0 1px 4px rgba(16,24,40,.08); }
+.stat { border-left:5px solid #13315c; }
+.stat .num { font-size:1.8rem; font-weight:700; }
+.stat.low { border-color:#2e7d6b; } .stat.med { border-color:#e0a800; } .stat.high { border-color:#c0392b; }
+.badge-low { background:#2e7d6b; } .badge-medium { background:#e0a800; color:#222; } .badge-high { background:#c0392b; }
+.gauge-wrap { position:relative; max-width:300px; margin:0 auto; }
+.gauge-text { position:absolute; left:0; right:0; bottom:8px; text-align:center; }
+.gauge-text .score { font-size:2.2rem; font-weight:700; line-height:1; }
+.report-text { white-space:pre-line; background:#f8f9fb; border-radius:8px; padding:1rem; font-size:.92rem; }
+.factor-up { color:#c0392b; } .factor-down { color:#2e7d6b; }
+.nav-pills .nav-link { color:#13315c; } .nav-pills .nav-link.active { background:#13315c; }
+@media print { nav, .lg-disclaimer, #tabs, #view-assess .col-lg-5, .no-print { display:none !important; } body { background:#fff; } }
